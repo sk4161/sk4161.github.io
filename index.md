@@ -20,8 +20,6 @@ Previously, I was a visiting researcher in the [Generative Intelligence Lab](htt
 
 {% include_relative _includes/experiences.md %}
 
-{% include_relative _includes/projects.md %}
-
 <!-- ## News
 
 - **[Jan. 2025]** Our work "User-Guided Correction of Reconstruction Errors in Structure-from-Motion" has been accepted to IUI 2025!
