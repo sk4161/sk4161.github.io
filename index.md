@@ -13,7 +13,7 @@ Previously, I was a visiting researcher in the [Generative Intelligence Lab](htt
 
 - Computer Vision & Graphics
   - 3D Perception
-  - Generative Model for Visual Content
+  - Graphic Design Generation
 - Human-Computer Interaction for CV/CG
 
 {% include_relative _includes/publications.md %}
