@@ -18,7 +18,7 @@
   <div class="col-sm-9">
     <div class="title">{% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
     {% if link.abstract %}
-    <div class="abstract" style="color:gray;">{{ link.abstract }}</div>
+    <div class="abstract">{{ link.abstract }}</div>
     {% endif %}
     <div class="author">{{ link.authors }}</div>
     <div class="periodical"><em>{{ link.conference }}</em></div>
@@ -48,7 +48,6 @@
   </div>
 </div>
 </li>
-<br>
 
 {% endfor %}
 

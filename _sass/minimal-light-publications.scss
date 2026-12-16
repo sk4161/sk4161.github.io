@@ -77,19 +77,22 @@ blockquote {
   ol.bibliography {
     list-style: none;
     padding: 0;
-    margin-top: 0;
+    margin: 0;
 
     li {
       min-height: 110px;
-      margin-bottom: 0.5rem;
+      margin-bottom: 1.25rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
 
       // Left column: teaser image and conference badge
       .abbr {
         position: relative;
-        height: 8rem;
-        margin-bottom: 0.5rem;
-        padding-right: 15px;
-        padding-left: 15px;
+        flex-shrink: 0;
+        margin-bottom: 0;
+        padding: 0;
 
         // An entry without a teaser image only needs room for the badge
         &.no-teaser {
@@ -100,11 +103,11 @@ blockquote {
         abbr {
           display: inline-block;
           background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          padding-left: 0.85rem;
+          padding-right: 0.85rem;
           position: absolute;
-          top: 8px;
-          left: 16px;
+          top: 6px;
+          left: 6px;
 
           // A badge without a teaser image stays in the normal flow
           &.badge-static {
@@ -129,19 +132,34 @@ blockquote {
       // Right column: title, authors, venue, and links
       .col-sm-9 {
         position: relative;
-        padding-right: 15px;
-        padding-left: 20px;
+        padding: 0 0 0 20px;
+        flex: 1;
+        min-width: 0;
 
-        @media print, screen and (min-width: 480px) {
-          width: 100%;
+        @media #{$phone} {
+          padding: 0;
+          margin-top: 10px;
         }
       }
 
       .title {
         font-weight: bolder;
+        line-height: 1.35;
+        margin-bottom: 4px;
+      }
+
+      .abstract {
+        color: #6c757d;
+        margin-bottom: 4px;
+
+        @include dark {
+          color: #a8abb3;
+        }
       }
 
       .author {
+        margin-bottom: 2px;
+
         a {
           border-bottom: 1px var(--global-theme-color);
 
@@ -157,12 +175,19 @@ blockquote {
         }
       }
 
+      .periodical {
+        margin-bottom: 6px;
+      }
+
       .links {
         a.btn {
+          display: inline-block;
+          line-height: 1.4;
           color: #000000;
           border: 1px solid #000000;
           padding: 0.1rem 0.5rem;
           font-size: 12px;
+          margin-right: 4px;
 
           @include dark {
             color: #ffffff;
@@ -213,14 +238,23 @@ blockquote {
       }
 
       .teaser {
+        display: block;
         border-radius: 8px;
-        box-shadow: 3px 3px 6px #888;
-        height: 123px;
-        width: 270px;
-        margin-top: 5px;
-        margin-left: 5px;
-        margin-bottom: 5px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+        height: 120px;
+        width: 210px;
+        margin: 0;
         object-fit: cover;
+
+        @include dark {
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+        }
+
+        @media #{$phone} {
+          width: 100%;
+          max-width: 280px;
+          height: 123px;
+        }
       }
     }
   }
