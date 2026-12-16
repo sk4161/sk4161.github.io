@@ -29,7 +29,7 @@ favicon_dark: ./assets/img/favicon-dark.png
 enable_footnote: true
 
 # Auto Dark Mode
-# You may use the option to disable the automatic dark theme
+# You may use the option to disable the automatic dark theme.
 auto_dark_mode: true
 
 # Font
@@ -37,8 +37,8 @@ auto_dark_mode: true
 font: "Sans Serif"
 
 # Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+# Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
+# google_analytics: G-XXXXXXXXXX
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
