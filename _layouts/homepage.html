@@ -15,8 +15,10 @@
     {% endif %}
 
     {% if site.github.build_revision %}{% assign asset_v = site.github.build_revision %}{% else %}{% assign asset_v = site.time | date: "%s" %}{% endif %}
-    <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
-    <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
+    {% assign favicon_type = "image/png" %}{% if site.favicon contains ".svg" %}{% assign favicon_type = "image/svg+xml" %}{% endif %}
+    {% assign favicon_dark_type = "image/png" %}{% if site.favicon_dark contains ".svg" %}{% assign favicon_dark_type = "image/svg+xml" %}{% endif %}
+    <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}?v={{ asset_v }}" type="{{ favicon_dark_type }}" />
+    <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}?v={{ asset_v }}" type="{{ favicon_type }}" />
     <script src="./assets/js/favicon-switcher.js?v={{ asset_v }}" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
